@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"liushuideng\startup_stm32f103xb.o"
+"liushuideng\main.o"
+"liushuideng\gpio.o"
+"liushuideng\usart.o"
+"liushuideng\stm32f1xx_it.o"
+"liushuideng\stm32f1xx_hal_msp.o"
+"liushuideng\stm32f1xx_hal_gpio_ex.o"
+"liushuideng\stm32f1xx_hal_uart.o"
+"liushuideng\stm32f1xx_hal.o"
+"liushuideng\stm32f1xx_hal_rcc.o"
+"liushuideng\stm32f1xx_hal_rcc_ex.o"
+"liushuideng\stm32f1xx_hal_gpio.o"
+"liushuideng\stm32f1xx_hal_dma.o"
+"liushuideng\stm32f1xx_hal_cortex.o"
+"liushuideng\stm32f1xx_hal_pwr.o"
+"liushuideng\stm32f1xx_hal_flash.o"
+"liushuideng\stm32f1xx_hal_flash_ex.o"
+"liushuideng\stm32f1xx_hal_exti.o"
+"liushuideng\system_stm32f1xx.o"
+--strict --scatter "liushuideng\liushuideng.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "liushuideng.map" -o liushuideng\liushuideng.axf
